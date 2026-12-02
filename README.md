@@ -1,5 +1,13 @@
 # MachineLearning
 
+## Задание 3. Логистическая регрессия
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/c40028ade8b56f43d02b9ac8371fda266204434d/Task3_LogReg_Colab.ipynb)
+
+В [ноутбуке по пунктам [1]–[7]](Task3_LogReg_Colab.ipynb) сохранены код, таблицы и графики. Чтобы повторить расчёты в Colab, выберите «Среда выполнения → Выполнить все». Данные генерируются в первой ячейке с кодом.
+
+В каждом из девяти вариантов к исходной выборке добавляются `A` копий точки `(B, −B, B, −B)` класса 0, где `A = 1, 10, 100` и `B = 5, 10, 20`. На всех десяти наборах сравниваются логистические модели по признаку `x2` и по прогнозу множественной линейной регрессии из четырёх признаков. На ROC-кривых отмечен порог 0,5, доверительные интервалы получены бутстрепом с 1000 повторами. Общая независимая выборка показывает, как добавленные точки влияют на качество классификации новых объектов.
+
 ## Задание 2. LDA
 
 [![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/main/Task2_LDA_Colab.ipynb)
