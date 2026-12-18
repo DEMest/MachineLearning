@@ -1,5 +1,17 @@
 # MachineLearning
 
+## Задание 4. PCA, UMAP, PaCMAP и t-SNE
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/10b12eae112284773f31d9bad6a1e1199f4e54bf/Task4_PCA_Colab.ipynb)
+
+[Ноутбук с расчётами по пунктам 1–9](Task4_PCA_Colab.ipynb) · [Отчёт с графиками и выводами](output/pdf/Task4_PCA.pdf)
+
+Сравниваем проекции трёх бинарных матриц, облака из 655 360 точек и [Dry Bean с Kaggle](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset). Для каждого набора показаны два случайных старта и старт после поворота PCA. У Dry Bean критерий Кайзера оставляет три компоненты, метод сломанной трости — две. Для логистической регрессии по пяти разбиениям выбраны семь компонент.
+
+Таблицы и графики уже сохранены. Для пересчёта нажмите «Открыть в Google Colab» и выберите «Среда выполнения → Выполнить все». В пункте 6 считаются девять проекций на всех точках, поэтому этот этап занимает больше всего времени. Повторный запуск в той же среде использует кэш `.task4-cache/`.
+
+В Colab ноутбук сам загружает [файл Dry Bean](data/Dry_Bean_Dataset.arff.gz) из GitHub и проверяет SHA-256. Если GitHub недоступен, используется архив с Kaggle. Авторы данных — M. Koklu и I. A. Ozkan, [публикация 2020 года](https://doi.org/10.1016/j.compag.2020.105507).
+
 ## Задание 3. Логистическая регрессия
 
 [![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/e3143eac7bbe9704e5b597ef39ab226f27fc9a08/Task3_LogReg_Colab.ipynb)
