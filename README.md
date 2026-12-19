@@ -2,7 +2,7 @@
 
 ## Задание 4. PCA, UMAP, PaCMAP и t-SNE
 
-[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/5f10d4c0240316d81d458c5be550dec64b39a787/Task4_PCA_Colab.ipynb)
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/2ea1e69dabc42e6125768a4a4025f29d27a7019a/Task4_PCA_Colab.ipynb)
 
 [Ноутбук с расчётами по пунктам 1–9](Task4_PCA_Colab.ipynb) · [Отчёт с графиками и выводами](output/pdf/Task4_PCA.pdf)
 
