@@ -1,5 +1,15 @@
 # MachineLearning
 
+## Задание 4. PCA, UMAP, PaCMAP и t-SNE
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/main/Task4_PCA_Colab.ipynb)
+
+[Ноутбук с расчётами по пунктам 1–9](Task4_PCA_Colab.ipynb) · [Отчёт с графиками и выводами](output/pdf/Task4_PCA.pdf)
+
+Все графики сохранены в ноутбуке. Для пересчёта в Colab выберите «Среда выполнения → Выполнить все». В пункте 6 строятся девять проекций по 655 360 точкам, поэтому расчёт может занять много времени.
+
+[Dry Bean с Kaggle](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset) загружается автоматически из [репозитория](data/Dry_Bean_Dataset.arff.gz). Авторы данных — [M. Koklu и I. A. Ozkan, 2020](https://doi.org/10.1016/j.compag.2020.105507).
+
 ## Задание 3. Логистическая регрессия
 
 [![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/e3143eac7bbe9704e5b597ef39ab226f27fc9a08/Task3_LogReg_Colab.ipynb)
