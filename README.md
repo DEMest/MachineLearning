@@ -1,5 +1,13 @@
 # MachineLearning
 
+## Задание 5. Naive Bayes и MICE
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/task-5/Task5_NaiveBayes_MICE_Colab.ipynb)
+
+В [ноутбуке по пунктам 1–8](Task5_NaiveBayes_MICE_Colab.ipynb) сохранены код, таблицы, графики и выводы. Для пересчёта в Colab выберите «Среда выполнения → Выполнить все». Синтетические данные создаются в ноутбуке, [таблица mad4j](https://github.com/mad4j/playboy-stats/blob/ab27c1e00283a7d62f0ac0796afeef30129b65c0/playboy-stats.xlsx) загружается автоматически.
+
+В первой части сравниваются границы Naive Bayes с KDE при семи углах поворота и границы LDA и Naive Bayes на четырёх признаках. Во второй части классифицируется цвет волос после удаления неполных строк или заполнения пропусков медианой, MICE и KNN. На ROC-кривых показаны рабочие точки и 95%-е доверительные интервалы по 1000 бутстреп-выборкам.
+
 ## Задание 2. LDA
 
 [![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/main/Task2_LDA_Colab.ipynb)
