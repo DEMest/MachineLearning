@@ -4,9 +4,25 @@
 
 [![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/task-5/Task5_NaiveBayes_MICE_Colab.ipynb)
 
-В [ноутбуке по пунктам 1–8](Task5_NaiveBayes_MICE_Colab.ipynb) сохранены код, таблицы, графики и выводы. Для пересчёта в Colab выберите «Среда выполнения → Выполнить все». Синтетические данные создаются в ноутбуке, [таблица mad4j](https://github.com/mad4j/playboy-stats/blob/ab27c1e00283a7d62f0ac0796afeef30129b65c0/playboy-stats.xlsx) загружается автоматически.
+В [ноутбуке по пунктам 1–8](Task5_NaiveBayes_MICE_Colab.ipynb) сохранены расчёты, графики и выводы. Для пересчёта в Colab выберите «Среда выполнения → Выполнить все». [Таблица mad4j](https://github.com/mad4j/playboy-stats/blob/ab27c1e00283a7d62f0ac0796afeef30129b65c0/playboy-stats.xlsx) загрузится автоматически.
 
-В первой части сравниваются границы Naive Bayes с KDE при семи углах поворота и границы LDA и Naive Bayes на четырёх признаках. Во второй части классифицируется цвет волос после удаления неполных строк или заполнения пропусков медианой, MICE и KNN. На ROC-кривых показаны рабочие точки и 95%-е доверительные интервалы по 1000 бутстреп-выборкам.
+## Задание 4. PCA, UMAP, PaCMAP и t-SNE
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/main/Task4_PCA_Colab.ipynb)
+
+[Ноутбук с расчётами по пунктам 1–9](Task4_PCA_Colab.ipynb) · [Отчёт с графиками и выводами](output/pdf/Task4_PCA.pdf)
+
+Все графики сохранены в ноутбуке. Для пересчёта в Colab выберите «Среда выполнения → Выполнить все». В пункте 6 строятся девять проекций по 655 360 точкам, поэтому расчёт может занять много времени.
+
+[Dry Bean с Kaggle](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset) загружается автоматически из [репозитория](data/Dry_Bean_Dataset.arff.gz). Авторы данных — [M. Koklu и I. A. Ozkan, 2020](https://doi.org/10.1016/j.compag.2020.105507).
+
+## Задание 3. Логистическая регрессия
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/e3143eac7bbe9704e5b597ef39ab226f27fc9a08/Task3_LogReg_Colab.ipynb)
+
+В [ноутбуке по пунктам [1]–[7]](Task3_LogReg_Colab.ipynb) сохранены код, таблицы и графики. Чтобы повторить расчёты в Colab, выберите «Среда выполнения → Выполнить все». Данные генерируются в первой ячейке с кодом.
+
+В каждом из девяти вариантов к исходной выборке добавляются `A` копий точки `(B, −B, B, −B)` класса 0, где `A = 1, 10, 100` и `B = 5, 10, 20`. На всех десяти наборах сравниваются логистические модели по признаку `x2` и по прогнозу множественной линейной регрессии из четырёх признаков. ROC и AUC каждой модели рассчитаны на общей независимой контрольной выборке. На кривых отмечен порог 0,5, доверительные интервалы получены бутстрепом с 1000 повторами. В пункте 7 рядом с выбросом подписана вероятность класса 1 для каждого среза. Окрестность выброса на срезе `x2 × x3` показана крупным планом.
 
 ## Задание 2. LDA
 
