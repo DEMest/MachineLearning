@@ -1,5 +1,11 @@
 # MachineLearning
 
+## Задание 5. Naive Bayes и MICE
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/task-5/Task5_NaiveBayes_MICE_Colab.ipynb)
+
+В [ноутбуке по пунктам 1–8](Task5_NaiveBayes_MICE_Colab.ipynb) сохранены расчёты, графики и выводы. Для пересчёта в Colab выберите «Среда выполнения → Выполнить все». [Таблица mad4j](https://github.com/mad4j/playboy-stats/blob/ab27c1e00283a7d62f0ac0796afeef30129b65c0/playboy-stats.xlsx) загрузится автоматически.
+
 ## Задание 4. PCA, UMAP, PaCMAP и t-SNE
 
 [![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DEMest/MachineLearning/blob/main/Task4_PCA_Colab.ipynb)
